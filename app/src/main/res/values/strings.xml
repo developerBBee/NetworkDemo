@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">NetworkDemo</string>
+
+    <string name="add_button_text">Add!</string>
+    <string name="create_button_text">Create!</string>
+    <string name="edit_button_text">Edit!</string>
+    <string name="get_button_text">Get!</string>
+    <string name="delete_button_text">Delete!</string>
+    <string name="comment_view_button_description">コメント表示ボタン</string>
+    <string name="edit_button_description">編集ボタン</string>
+    <string name="delete_button_description">削除ボタン</string>
+    <string name="post_id_text">PostID: %1$s</string>
+    <string name="views_count_text">%1$d views</string>
+    <string name="create_post_dialog_title">Create Post</string>
+    <string name="edit_post_dialog_title">Edit Post</string>
+    <string name="post_title_hint">Post title</string>
+    <string name="post_id_hint">Post ID</string>
+</resources>
